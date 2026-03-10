@@ -26,7 +26,7 @@ export default function Beers() {
     <main className="beers-main">
       <div className="soup_label">ស្រាបៀរ​ និង​ ទឹក</div>
       <div className="label2">
-        <p>ទឹកក 1 ធុង​ 2000 រៀល</p>
+        <p>ទឹកកក 1 ធុង​ 2000 រៀល</p>
         <p>ដូរក្រវិលកំប៉ុងគ្រប់ប្រភេទ​ 1 ក្រវិល 2000 រៀល</p>
       </div>
       <div className="list-view-container">

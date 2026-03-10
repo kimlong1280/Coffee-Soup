@@ -1,0 +1,13 @@
+.drink-main {
+  max-width: 1200px; margin: 120px auto 2rem;
+  padding: 0 0.75rem; text-align: center;
+}
+.drink-title {
+  font-family: var(--font-khmer-display);
+  font-size: 2rem; color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+.drink-coming {
+  font-family: var(--font-khmer-body);
+  color: var(--color-text-muted); font-size: 1.1rem;
+}

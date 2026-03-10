@@ -1,0 +1,41 @@
+.beers-main {
+  max-width: 1200px;
+  margin: 80px auto 2rem;
+  padding: 0 0.75rem;
+}
+.soup_label {
+  font-family: var(--font-khmer-display, 'Moul', serif);
+  color: #fff; padding: 0.35rem 1rem;
+  border-left: 6px solid #ffcb83; font-size: 1.05rem; line-height: 2.4;
+  background: linear-gradient(to right, #e8820c 0%, #f39c12 45%, rgba(253,246,237,0) 100%);
+  border-radius: 0 6px 6px 0; margin: 1.25rem 0 0.5rem 0;
+  display: inline-block; min-width: 160px;
+  animation: labelPulse 3s ease infinite, slideInLeft 0.5s ease both;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+.soup_label::before { content: '✦'; margin-right: 0.4rem; color: #f5c842; font-size: 0.75em; vertical-align: middle; }
+
+.label2 {
+  font-family: var(--font-khmer-body);
+  background: linear-gradient(135deg, #fff8ee, #fff3e0);
+  border: 1px solid #f5ddb0; border-left: 4px solid #f39c12;
+  border-radius: 0 8px 8px 0; padding: 0.55rem 1rem;
+  margin: 0 0 0.9rem 0; display: inline-flex;
+  flex-direction: column; gap: 0.2rem;
+  animation: fadeDown 0.6s ease both 0.3s;
+  opacity: 0; animation-fill-mode: forwards;
+}
+.label2 p { font-size: 0.82rem; color: #5c3d1e; line-height: 1.9; margin: 0; }
+.label2 p::before { content: '• '; color: #e8820c; font-weight: 700; }
+
+.list-view-container {
+  max-width: 900px; margin: 0.5rem auto 1.5rem;
+  padding: 0; display: grid; gap: 0.6rem;
+}
+@media (min-width: 600px) {
+  .label2 { flex-direction: row; gap: 1.5rem; }
+  .label2 p { font-size: 0.88rem; }
+}
+@media (min-width: 900px) {
+  .list-view-container { grid-template-columns: repeat(2, 1fr); max-width: 1100px; gap: 1rem; }
+}

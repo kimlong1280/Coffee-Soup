@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanuman:wght@100;300;400;700;900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Moul&display=swap');
+
+:root {
+  --color-primary: #e8820c;
+  --color-primary-light: #f39c12;
+  --color-primary-dark: #c0690a;
+  --color-accent: #ffcb83;
+  --color-gold: #f5c842;
+  --color-bg: #fdf6ed;
+  --color-surface: #ffffff;
+  --color-text: #2c1a0e;
+  --color-text-muted: #7a5c3e;
+  --color-border: #f0dfc0;
+  --font-khmer-display: 'Moul', serif;
+  --font-khmer-body: 'Kantumruy Pro', sans-serif;
+  --font-khmer-alt: 'Hanuman', serif;
+  --navbar-height: 70px;
+  --container-width: 1140px;
+  --navbar-padding: 1.25rem;
+  --transition-speed: 0.25s;
+  --shadow-sm: 0 2px 8px rgba(180,100,20,0.1);
+  --shadow-md: 0 6px 24px rgba(180,100,20,0.15);
+  --shadow-lg: 0 12px 40px rgba(180,100,20,0.2);
+  --footer-bg: #1e1007;
+  --footer-text: #e0c9a8;
+  --footer-heading: #ffffff;
+  --footer-link-hover: #ffcb83;
+  --footer-border: #3a2010;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-khmer-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: 90%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes borderDraw {
+  from { width: 0; }
+  to   { width: 60px; }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeRight {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes flipUp {
+  from { opacity: 0; transform: perspective(600px) rotateX(30deg) translateY(20px); }
+  to   { opacity: 1; transform: perspective(600px) rotateX(0deg) translateY(0); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes labelPulse {
+  0%, 100% { box-shadow: 4px 0 0 0 #ffcb83; }
+  50%       { box-shadow: 7px 0 0 0 #f5c842; }
+}
+@keyframes imageBob {
+  0%, 100% { transform: translateY(0) rotate(-0.5deg); }
+  50%       { transform: translateY(-7px) rotate(0.5deg); }
+}
+@keyframes priceGlow {
+  0%, 100% { text-shadow: 0 0 0px #f39c12; }
+  50%       { text-shadow: 0 0 12px rgba(243,156,18,0.45); }
+}
+@keyframes heroBannerIn {
+  from { opacity: 0; transform: scale(0.96) translateY(16px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
